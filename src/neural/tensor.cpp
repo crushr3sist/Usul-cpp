@@ -53,12 +53,15 @@ Tensor Tensor::sum(std::vector<std::size_t> axes) {
 }
 
 Tensor Tensor::transpose() {
-  return Tensor(xt::transpose(this->heart->data));
+  auto k = Tensor(xt::transpose(this->heart->data));
+  k.heart->gradients = xt::transpose(this->heart->gradients);
+  return k;
 }
 
 // reshape CAN stay in-place if you want Y_true.reshape({4, 1}) to work as written:
 Tensor Tensor::reshape(std::vector<int> shape) {
   this->heart->data.reshape(shape);
+  this->heart->gradients.reshape(shape);
   return *this;
 }
 

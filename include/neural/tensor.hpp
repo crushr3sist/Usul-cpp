@@ -55,8 +55,9 @@ public:
           os << ",";
       }
       if (sv.raw_shape.size() == 1) {
-        os << ")";
+        os << ",";
       }
+      os << ")";
       return os;
     }
 

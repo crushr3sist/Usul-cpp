@@ -1,12 +1,11 @@
 // NOTE - once the errors go away, the library is finished :)
 
-#include "neural/computegraph.hpp"
 #include <usul.hpp>
 using namespace std;
 
 int main() {
   double LR = 0.1;
-  int EPOCH = 1000;
+  int EPOCH = 5000;
   // lets write the forward pass
 
   Tensor X = {
@@ -51,7 +50,10 @@ int main() {
     auto loss = (S - Y_true) * (S - Y_true);
     loss = loss.mean();
 
-    cout << loss << "\n";
+    cout << "Loss: " << loss << "\n";
+    cout << "guesses: " << "\n"
+         << S << "\n";
+    cout << "should be: " << Y_true << "\n";
 
     loss.backwards();
 
