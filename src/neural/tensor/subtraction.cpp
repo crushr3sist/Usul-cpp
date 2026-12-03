@@ -1,4 +1,5 @@
 #include <usul.hpp>
+namespace Usul {
 
 // tensor + tensor
 Tensor Tensor::operator-(const Tensor &other) const {
@@ -41,7 +42,7 @@ Tensor Tensor::operator-(const Tensor &other) const {
 }
 
 // tensor + 1.0
-Tensor Tensor::operator-(double other) const {
+Tensor Tensor::operator-(float other) const {
   auto this_ptr = this->heart;
 
   Tensor result(this->heart->data - other);
@@ -63,7 +64,7 @@ Tensor Tensor::operator-(double other) const {
 }
 
 // 1.0 + tensor
-Tensor operator-(double lhs, const Tensor &rhs) {
+Tensor operator-(float lhs, const Tensor &rhs) {
   auto rhs_ptr = rhs.heart;
 
   Tensor result(lhs - rhs.heart->data);
@@ -83,3 +84,4 @@ Tensor operator-(double lhs, const Tensor &rhs) {
 
   return result;
 }
+} // namespace Usul

@@ -1,4 +1,5 @@
 #include "usul.hpp"
+namespace Usul {
 
 Node::Node(
     uint8_t op,
@@ -15,3 +16,4 @@ size_t Node::increment_uid() {
   State::UID.fetch_add(1);
   return State::UID;
 }
+} // namespace Usul

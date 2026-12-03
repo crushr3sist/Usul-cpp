@@ -7,6 +7,9 @@
 #include <xtensor-blas/xlinalg.hpp>
 #include "usul.hpp"
 
+
+namespace Usul {
+
 Tensor MSE();
 Tensor MSE_Prime();
 
@@ -14,3 +17,4 @@ Tensor BGD();
 Tensor BGD_prime();
 Tensor SGD();
 Tensor SGD_prime();
+} // namespace Usul

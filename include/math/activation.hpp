@@ -5,9 +5,10 @@
 #include <xtensor/views/xview.hpp>
 #include <xtensor/generators/xrandom.hpp>
 #include <xtensor-blas/xlinalg.hpp>
+namespace Usul {
 
-Tensor generate_random_matrix(const std::vector<int> &shape, double low, double high);
 Tensor ReLU(Tensor data);
 Tensor ReLU_prime(Tensor data);
 Tensor Sigmoid(Tensor data);
 Tensor Sigmoid_prime(Tensor data);
+} // namespace Usul

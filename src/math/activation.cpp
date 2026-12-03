@@ -1,10 +1,5 @@
 #include "usul.hpp"
-
-Tensor generate_random_matrix(const std::vector<int> &shape, double low, double high) {
-  auto random_expression = xt::random::rand<double>(shape, low, high);
-  Tensor _(random_expression);
-  return _;
-}
+namespace Usul {
 
 Tensor Tensor::ReLU() {
   // we are setting the current state of our node
@@ -93,3 +88,4 @@ Tensor Tensor::Sigmoid_prime() {
 
   return result;
 }
+} // namespace Usul

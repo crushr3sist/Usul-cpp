@@ -5,6 +5,7 @@
         "xtensor",
         "xtensor-blas",
         "openblas",
-        "lapack"
+        "lapack",
+        "dawn"
     ]
 }

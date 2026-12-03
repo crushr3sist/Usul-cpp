@@ -11,9 +11,14 @@
 #include <xtensor/containers/xarray.hpp>
 #include <xtensor/core/xtensor_forward.hpp>
 #include <xtensor/misc/xmanipulation.hpp>
+#include <gpu/gpu.hpp>
+#include <gpu.hpp>
 
-namespace State {
+#include <neural/layers/layers.hpp>
+#include <neural/layers/Conv2D.hpp>
+
+namespace Usul::State {
 inline constinit std::atomic<size_t> UID{0};
 inline ComputeGraph ComputeGraph;
 
-} // namespace State
+} // namespace Usul::State

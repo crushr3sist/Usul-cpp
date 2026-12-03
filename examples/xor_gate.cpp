@@ -1,4 +1,4 @@
-#include <usul/usul.hpp>
+#include <usul.hpp>
 
 int main() {
   double LR = 0.1;

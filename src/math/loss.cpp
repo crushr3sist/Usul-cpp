@@ -1,5 +1,6 @@
 
 #include "neural/tensor.hpp"
+namespace Usul {
 
 Tensor Tensor::MSE(const Tensor &Y_true) {
   auto distance = *this - Y_true;
@@ -16,3 +17,4 @@ Tensor Tensor::MSE(const Tensor &Y_true) {
 // Tensor Tensor::SGD() {
 // }
 // Tensor Tensor::SGD_prime() {}
+} // namespace Usul

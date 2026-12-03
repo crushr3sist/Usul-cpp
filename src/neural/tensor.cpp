@@ -1,11 +1,13 @@
-#include "usul.hpp"
+#include <usul.hpp>
 #include <xtensor/generators/xbuilder.hpp>
 
-Tensor::Tensor(xt::xarray<double> data) {
+namespace Usul {
+
+Tensor::Tensor(xt::xarray<float> data) {
   // generate the data struct and then install the data into it.
   this->heart = std::make_shared<Heart>();
   this->heart->data = std::move(data);
-  this->heart->gradients = xt::zeros<double>(this->heart->data.shape());
+  this->heart->gradients = xt::zeros<float>(this->heart->data.shape());
   this->heart->backwards = []() {};
 }
 
@@ -17,7 +19,7 @@ Tensor Tensor::exponential() {
   return Tensor(xt::exp(this->heart->data));
 }
 
-Tensor Tensor::max(double value) {
+Tensor Tensor::max(float value) {
   return Tensor(xt::maximum(this->heart->data, value));
 }
 
@@ -34,7 +36,7 @@ Tensor Tensor::mean() {
 
   result.heart->backwards = [this_ptr, result_ptr]() {
     if (auto result_heart = result_ptr.lock()) {
-      this_ptr->gradients += result_heart->gradients / static_cast<double>(this_ptr->data.size());
+      this_ptr->gradients += result_heart->gradients / static_cast<float>(this_ptr->data.size());
     }
   };
 
@@ -69,7 +71,7 @@ void Tensor::backwards() {
 
   // basically, this function should do 3 things
   // 1. it should seed the last entries gradients with the same shape as data but fill the gradients with 1
-  this->heart->gradients = xt::ones<double>(this->heart->data.shape());
+  this->heart->gradients = xt::ones<float>(this->heart->data.shape());
 
   // 2. iterate through the rest of the compute graph
   for (size_t i = State::UID; i > 0; i--) {
@@ -81,15 +83,16 @@ void Tensor::backwards() {
   State::ComputeGraph.clear();
 }
 
-void Tensor::step(double LR) {
+void Tensor::step(float LR) {
 
   // 3. modify the data by the gradients
   this->heart->data -= LR * heart->gradients;
 
   // 4. we then need to clear the gradients
-  this->heart->gradients = xt::zeros<double>(heart->data.shape());
+  this->heart->gradients = xt::zeros<float>(heart->data.shape());
 }
 
 Tensor Tensor::grad() {
   return this->heart->gradients;
 }
+} // namespace Usul

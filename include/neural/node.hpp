@@ -6,7 +6,7 @@
 #include "neural/tensor.hpp"
 #include <cstdint>
 
-using namespace std;
+namespace Usul {
 
 enum OP : uint8_t {
   OP_ADD = 1,      // + addition
@@ -43,3 +43,4 @@ public:
 
   static size_t increment_uid();
 };
+} // namespace Usul

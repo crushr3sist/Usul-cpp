@@ -8,11 +8,13 @@
 #include <memory>
 #include <xtensor/utils/xutils.hpp>
 
+namespace Usul {
+
 struct Heart {
   // we need to move the data here.
-  // these can be turned into a struct which can then be made into a shared pointer mutable std::shared_ptr<xt::xarray<double>> data;
-  mutable xt::xarray<double> data;
-  mutable xt::xarray<double> gradients;
+  // these can be turned into a struct which can then be made into a shared pointer mutable std::shared_ptr<xt::xarray<float>> data;
+  mutable xt::xarray<float> data;
+  mutable xt::xarray<float> gradients;
   std::function<void()> backwards;
   std::vector<std::shared_ptr<Heart>> children;
 };
@@ -21,19 +23,22 @@ class Tensor {
 
 public:
   // these many constructors, just so it doesnt have a sook when its not put into curly brace parameters.
-  Tensor(xt::xarray<double> data);
+  Tensor(xt::xarray<float> data);
+  // single depth
+  Tensor(xt::nested_initializer_list_t<float, 1> data)
+      : Tensor(xt::xarray<float>(data)) {}
+  // float depth
+  Tensor(xt::nested_initializer_list_t<float, 2> data)
+      : Tensor(xt::xarray<float>(data)) {}
+  // triple depth
+  Tensor(xt::nested_initializer_list_t<float, 3> data)
+      : Tensor(xt::xarray<float>(data)) {}
+  // quadruple depth
+  Tensor(xt::nested_initializer_list_t<float, 4> data)
+      : Tensor(xt::xarray<float>(data)) {}
 
-  Tensor(xt::nested_initializer_list_t<double, 1> data)
-      : Tensor(xt::xarray<double>(data)) {}
-
-  Tensor(xt::nested_initializer_list_t<double, 2> data)
-      : Tensor(xt::xarray<double>(data)) {}
-
-  Tensor(xt::nested_initializer_list_t<double, 3> data)
-      : Tensor(xt::xarray<double>(data)) {}
-
-  Tensor(xt::nested_initializer_list_t<double, 4> data)
-      : Tensor(xt::xarray<double>(data)) {}
+  // empty operator
+  Tensor() = default;
 
   // our __str__ method overload.
   friend std::ostream &operator<<(std::ostream &os, const Tensor &t) {
@@ -42,7 +47,7 @@ public:
   }
 
   // define the type xtensor uses for its shape vectors
-  using shapeType = typename xt::xarray<double>::shape_type;
+  using shapeType = typename xt::xarray<float>::shape_type;
 
   // we're using proxy pattern for seperating the view from the logic
   struct shapeView {
@@ -70,22 +75,23 @@ public:
       return raw_shape.end();
     }
     size_t size() const { return raw_shape.size(); }
+
     size_t operator[](size_t index) const { return raw_shape[index]; }
   };
 
   // addition
   Tensor operator+(const Tensor &other) const;
   // addition scalar rhs
-  Tensor operator+(double other) const;
+  Tensor operator+(float other) const;
   // addition scalar lhs
-  friend Tensor operator+(double lhs, const Tensor &rhs);
+  friend Tensor operator+(float lhs, const Tensor &rhs);
 
   // element wise
   Tensor operator*(const Tensor &other) const;
   // element wise scalar rhs
-  Tensor operator*(double other) const;
+  Tensor operator*(float other) const;
   // element wise scalar lhs
-  friend Tensor operator*(double lhs, const Tensor &rhs);
+  friend Tensor operator*(float lhs, const Tensor &rhs);
 
   // dot product
   Tensor operator%(const Tensor &other) const;
@@ -93,14 +99,14 @@ public:
   // subtract
   Tensor operator-(const Tensor &other) const;
   // subtract scalar rhs
-  Tensor operator-(double other) const;
+  Tensor operator-(float other) const;
   // subtract scalar lhs
-  friend Tensor operator-(double lhs, const Tensor &rhs);
+  friend Tensor operator-(float lhs, const Tensor &rhs);
 
   // auxilary operations
   Tensor operator-();
   Tensor exponential();
-  Tensor max(double value);
+  Tensor max(float value);
   Tensor mean();
   Tensor transpose();
   Tensor reshape(std::vector<int> shape);
@@ -110,6 +116,11 @@ public:
 
   [[nodiscard]] shapeView shape() const {
     return shapeView{heart->data.shape()};
+  }
+
+  // access operator
+  float &operator[](size_t index) {
+    return this->heart->data[index];
   }
 
   // activation functions
@@ -129,10 +140,11 @@ public:
 
   // backwards
   void backwards();
-  void step(double LR);
+  void step(float LR);
   Tensor grad();
 
 private:
   // these can be turned into a struct which can then be made into a shared pointer
-  mutable std::shared_ptr<Heart> heart;
+  mutable std::shared_ptr<Usul::Heart> heart;
 };
+}; // namespace Usul
