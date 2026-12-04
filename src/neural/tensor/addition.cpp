@@ -86,8 +86,6 @@ Tensor Tensor::operator+(const Tensor &other) const {
   // This ensures the shader's linear indexing matches the dispatch grid.
   std::string shaderSource = KaddT2TKernel;
 
-  std::println("shader source: {}", shaderSource);
-
   const std::string placeholder = "{{workgroupsX}}";
   const auto position = shaderSource.find(placeholder);
 

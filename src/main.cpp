@@ -25,52 +25,65 @@ void print_mnist(Usul::Tensor &images, size_t image_index) {
 }
 
 int main() {
-  double LR = 0.1;
-  int EPOCH = 1000;
-  // lets write the forward pass
 
-  // okay so we need a layer of inputs, which is 784
-  Usul::DenseLayer Input(784, 784);
-  // we need it to go through two hidden layers
-  Usul::DenseLayer H1(784, 256);
-  // lets narrow our inputs
-  Usul::DenseLayer H2(256, 128);
-  // then we need an output
-  Usul::DenseLayer Output(128, 10);
+  Usul::Tensor A = {1.0, 2.0, 3.0};
+  Usul::Tensor B = {3.0, 4.0, 5.0};
 
-  // now we need to load our data into our tensors
-  auto training_imgs = Usul::read_idx3("../data/archive/train-images.idx3-ubyte", 0, 1);
-  auto training_lbls = Usul::read_idx1("../data/archive/train-labels.idx1-ubyte");
-  cout << training_imgs;
+  auto addition = A + B;
+  // auto subtraction = A - B;
+  // auto hadamard = A * B;
+  // auto dot = A % B;
 
-  print_mnist(training_imgs, 0);
+  // double LR = 0.1;
+  // int EPOCH = 1000;
+  // // lets write the forward pass
 
-  for (size_t i = 0; i < EPOCH; i++) {
-    // now we can do our forward pass.
-    // okay so we have an image, and now we need to just feed it forward doing relus.
-    auto Z1 = Input.forward(training_imgs);
-    auto A = Z1.ReLU();
+  // // okay so we need a layer of inputs, which is 784
+  // Usul::DenseLayer Input(784, 784);
+  // // we need it to go through two hidden layers
+  // Usul::DenseLayer H1(784, 256);
+  // // lets narrow our inputs
+  // Usul::DenseLayer H2(256, 128);
+  // // then we need an output
+  // Usul::DenseLayer Output(128, 10);
 
-    auto Z2 = H1.forward(A);
+  // // now we need to load our data into our tensors
+  // auto training_imgs = Usul::read_idx3("../data/archive/train-images.idx3-ubyte", 0, 1);
+  // auto training_lbls = Usul::read_idx1("../data/archive/train-labels.idx1-ubyte");
+  // cout << training_imgs;
 
-    auto Z3 = H2.forward(Z2);
+  // print_mnist(training_imgs, 0);
 
-    auto S = Z3.Sigmoid();
+  // for (size_t i = 0; i < EPOCH; i++) {
+  //   // now we can do our forward pass.
+  //   // okay so we have an image, and now we need to just feed it forward doing relus.
+  //   auto Z1 = Input.forward(training_imgs);
+  //   auto Z2 = H1.forward(Z1);
 
-    auto loss = (S - training_lbls) * (S - training_lbls);
-    loss = loss.mean();
+  //   auto Z3 = H2.forward(Z2);
 
-    cout << "Loss: " << loss << "\n";
-    cout << "guesses: " << "\n"
-         << S << "\n";
-    cout << "should be: " << training_lbls << "\n";
+  //   auto S = Z3.Sigmoid();
 
-    loss.backwards();
+  //   auto loss = (S - training_lbls) * (S - training_lbls);
 
-    Input.step(LR);
-    H1.step(LR);
-    H2.step(LR);
-    Output.step(LR);
-    Usul::State::ComputeGraph.clear();
-  }
+  //   // the loss and sigmoid output need to be compatible shapes
+
+  //   std::cout << "S:" << S.shape() << "x" << training_lbls.shape() << ":loss" << "\n";
+
+  //   loss = loss.mean();
+
+  //   cout << "Loss: " << loss << "\n";
+  //   cout << "guesses: " << "\n"
+  //        << S << "\n";
+  //   cout << "should be: " << training_lbls << "\n";
+
+  //   loss.backwards();
+
+  //   Input.step(LR);
+  //   H1.step(LR);
+  //   H2.step(LR);
+  //   Output.step(LR);
+
+  //   Usul::State::ComputeGraph.clear();
+  // }
 }
