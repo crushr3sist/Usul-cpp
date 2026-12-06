@@ -2,12 +2,40 @@
     "version": 3,
     "configurePresets": [
         {
-            "name": "vcpkg-default",
-            "displayName": "vcpkg Default",
-            "description": "Configure using vcpkg toolchain",
+            "name": "vcpkg-base",
+            "hidden": true,
             "binaryDir": "${sourceDir}/build",
             "cacheVariables": {
-                "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
+                "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+                "VCPKG_INSTALLED_DIR": "${sourceDir}/vcpkg_installed"
+            }
+        },
+        {
+            "name": "vcpkg-macos",
+            "displayName": "vcpkg macOS",
+            "inherits": "vcpkg-base",
+            "condition": {
+                "type": "equals",
+                "lhs": "${hostSystemName}",
+                "rhs": "Darwin"
+            }
+        },
+        {
+            "name": "vcpkg-windows",
+            "displayName": "vcpkg Windows (Ninja)",
+            "inherits": "vcpkg-base",
+            "generator": "Ninja",
+            "architecture": {
+                "value": "x64",
+                "strategy": "external"
+            },
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug"
+            },
+            "condition": {
+                "type": "equals",
+                "lhs": "${hostSystemName}",
+                "rhs": "Windows"
             }
         }
     ]

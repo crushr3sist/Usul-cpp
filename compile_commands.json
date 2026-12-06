@@ -1,68 +1,68 @@
 [
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/main.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/main.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/main.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/main.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\main.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\main.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/main.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/main.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/neural/tensor.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/neural/tensor.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/neural/tensor.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/neural/tensor.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\neural\\tensor.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\neural\\tensor.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/neural/tensor.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/neural/tensor.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/neural/node.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/neural/node.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/neural/node.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/neural/node.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\neural\\node.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\neural\\node.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/neural/node.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/neural/node.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/neural/computegraph.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/neural/computegraph.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/neural/computegraph.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/neural/computegraph.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\neural\\computegraph.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\neural\\computegraph.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/neural/computegraph.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/neural/computegraph.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/math/activation.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/math/activation.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/math/activation.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/math/activation.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\math\\activation.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\math\\activation.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/math/activation.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/math/activation.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/math/loss.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/math/loss.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/math/loss.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/math/loss.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\math\\loss.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\math\\loss.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/math/loss.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/math/loss.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/neural/tensor/addition.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/neural/tensor/addition.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/neural/tensor/addition.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/neural/tensor/addition.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\neural\\tensor\\addition.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\neural\\tensor\\addition.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/neural/tensor/addition.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/neural/tensor/addition.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/neural/tensor/elementwise.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/neural/tensor/elementwise.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/neural/tensor/elementwise.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/neural/tensor/elementwise.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\neural\\tensor\\elementwise.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\neural\\tensor\\elementwise.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/neural/tensor/elementwise.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/neural/tensor/elementwise.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/neural/tensor/subtraction.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/neural/tensor/subtraction.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/neural/tensor/subtraction.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/neural/tensor/subtraction.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\neural\\tensor\\subtraction.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\neural\\tensor\\subtraction.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/neural/tensor/subtraction.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/neural/tensor/subtraction.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/gpu/gpu.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/gpu/gpu.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/gpu/gpu.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/gpu/gpu.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\gpu\\gpu.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\gpu\\gpu.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/gpu/gpu.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/gpu/gpu.cpp.obj"
 },
 {
-  "directory": "/Users/ronny/Desktop/AI/Usul/build",
-  "command": "/usr/bin/clang++ -I/Users/ronny/Desktop/AI/Usul/include -I/Users/ronny/Desktop/AI/Usul/build/_deps/gpu_cpp-src -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include/openblas -isystem /Users/ronny/Desktop/AI/Usul/build/vcpkg_installed/arm64-osx/include -g -std=gnu++23 -arch arm64 -o CMakeFiles/Usul.dir/src/neural/layers/Conv2D.cpp.o -c /Users/ronny/Desktop/AI/Usul/src/neural/layers/Conv2D.cpp",
-  "file": "/Users/ronny/Desktop/AI/Usul/src/neural/layers/Conv2D.cpp",
-  "output": "/Users/ronny/Desktop/AI/Usul/build/CMakeFiles/Usul.dir/src/neural/layers/Conv2D.cpp.o"
+  "directory": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\include -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include\\openblas -external:IC:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++latest -MDd /FoCMakeFiles\\Usul.dir\\src\\neural\\layers\\Conv2D.cpp.obj /FdCMakeFiles\\Usul.dir\\ /FS -c C:\\Users\\ronny\\Desktop\\dev\\AI\\Usul-cpp\\src\\neural\\layers\\Conv2D.cpp",
+  "file": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/src/neural/layers/Conv2D.cpp",
+  "output": "C:/Users/ronny/Desktop/dev/AI/Usul-cpp/build/CMakeFiles/Usul.dir/src/neural/layers/Conv2D.cpp.obj"
 }
 ]

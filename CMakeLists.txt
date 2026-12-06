@@ -10,17 +10,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 find_package(OpenBLAS CONFIG REQUIRED)
 find_package(xtensor CONFIG REQUIRED)
 find_package(xtensor-blas CONFIG REQUIRED)
-find_package(Dawn CONFIG REQUIRED)
-
-
-include(FetchContent)
-FetchContent_Declare(
-    gpu_cpp
-    GIT_REPOSITORY https://github.com/AnswerDotAI/gpu.cpp.git
-    GIT_TAG        main
-    SOURCE_SUBDIR  non_existent_dir
-)
-FetchContent_MakeAvailable(gpu_cpp)
+find_package(CUDAToolkit REQUIRED)
 
 
 # Create executable
@@ -48,8 +38,6 @@ target_link_libraries(
         OpenBLAS::OpenBLAS
         xtensor
         xtensor-blas
-        dawn::webgpu_dawn
-
 )
 
 # Project headers

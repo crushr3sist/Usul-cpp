@@ -52,7 +52,7 @@ Tensor read_idx1(const std::string &path) {
   file.read(reinterpret_cast<char *>(buffer.data()), num_items);
 
   // Allocate contiguous float column vector
-  xt::xarray<float> labels = xt::zeros<float>({(size_t)num_items, 1ul});
+  xt::xarray<float> labels = xt::zeros<float>({(size_t)num_items, 1uz});
   for (uint32_t i = 0; i < num_items; ++i) {
     labels(i, 0) = static_cast<float>(buffer[i]);
   }

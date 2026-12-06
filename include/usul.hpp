@@ -11,8 +11,6 @@
 #include <xtensor/containers/xarray.hpp>
 #include <xtensor/core/xtensor_forward.hpp>
 #include <xtensor/misc/xmanipulation.hpp>
-#include <gpu/gpu.hpp>
-#include <gpu.hpp>
 
 #include <neural/layers/layers.hpp>
 #include <neural/layers/Conv2D.hpp>

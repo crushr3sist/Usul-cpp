@@ -1,76 +1,81 @@
 
 #include <usul.hpp>
+#include <print>
+
 using namespace std;
 
-void print_mnist(Usul::Tensor &images, size_t image_index) {
-  // A gradient of characters from dark to light
-  const char *shades = " .:-=+*#%@";
+// void print_mnist(Usul::Tensor &images, size_t image_index) {
+//   // A gradient of characters from dark to light
+//   const char *shades = " .:-=+*#%@";
 
-  std::cout << "\n--- MNIST Image Index: " << image_index << " ---\n";
+//   std::cout << "\n--- MNIST Image Index: " << image_index << " ---\n";
 
-  for (int y = 0; y < 28; y++) {
-    for (int x = 0; x < 28; x++) {
-      // Grab the normalized 0.0 - 1.0 float
-      float pixel = images[image_index * 784 + (y * 28 + x)];
+//   for (int y = 0; y < 28; y++) {
+//     for (int x = 0; x < 28; x++) {
+//       // Grab the normalized 0.0 - 1.0 float
+//       float pixel = images[image_index * 784 + (y * 28 + x)];
 
-      // Map the float to an index between 0 and 9
-      int shade_idx = static_cast<int>(pixel * 9.9f);
+//       // Map the float to an index between 0 and 9
+//       int shade_idx = static_cast<int>(pixel * 9.9f);
 
-      // Print the character twice to fix the vertical terminal stretching
-      std::cout << shades[shade_idx] << shades[shade_idx];
-    }
-    std::cout << "\n";
-  }
-  std::cout << "------------------------------\n";
-}
+//       // Print the character twice to fix the vertical terminal stretching
+//       std::cout << shades[shade_idx] << shades[shade_idx];
+//     }
+//     std::cout << "\n";
+//   }
+//   std::cout << "------------------------------\n";
+// }
 
 int main() {
-  double LR = 0.1;
-  int EPOCH = 1000;
-  // lets write the forward pass
 
-  // okay so we need a layer of inputs, which is 784
-  Usul::DenseLayer Input(784, 784);
-  // we need it to go through two hidden layers
-  Usul::DenseLayer H1(784, 256);
-  // lets narrow our inputs
-  Usul::DenseLayer H2(256, 128);
-  // then we need an output
-  Usul::DenseLayer Output(128, 10);
+  std::println("hello world");
+  // double LR = 0.1;
+  // int EPOCH = 1000;
+  // // lets write the forward pass
 
-  // now we need to load our data into our tensors
-  auto training_imgs = Usul::read_idx3("../data/archive/train-images.idx3-ubyte", 0, 1);
-  auto training_lbls = Usul::read_idx1("../data/archive/train-labels.idx1-ubyte");
-  cout << training_imgs;
+  // // okay so we need a layer of inputs, which is 784
+  // Usul::DenseLayer Input(784, 784);
+  // // we need it to go through two hidden layers
+  // Usul::DenseLayer H1(784, 256);
+  // // lets narrow our inputs
+  // Usul::DenseLayer H2(256, 128);
+  // // then we need an output
+  // Usul::DenseLayer Output(128, 10);
 
-  print_mnist(training_imgs, 0);
+  // // now we need to load our data into our tensors
+  // auto training_imgs = Usul::read_idx3("../data/archive/train-images.idx3-ubyte", 0, 1);
+  // auto training_lbls = Usul::read_idx1("../data/archive/train-labels.idx1-ubyte");
+  // std::cout << training_imgs;
 
-  for (size_t i = 0; i < EPOCH; i++) {
-    // now we can do our forward pass.
-    // okay so we have an image, and now we need to just feed it forward doing relus.
-    auto Z1 = Input.forward(training_imgs);
-    auto A = Z1.ReLU();
+  // print_mnist(training_imgs, 0);
 
-    auto Z2 = H1.forward(A);
+  // for (size_t i = 0; i < EPOCH; i++) {
+  //   // now we can do our forward pass.
+  //   // okay so we have an image, and now we need to just feed it forward doing relus.
+  //   auto Z1 = Input.forward(training_imgs);
+  //   auto A = Z1.ReLU();
 
-    auto Z3 = H2.forward(Z2);
+  //   auto Z2 = H1.forward(A);
 
-    auto S = Z3.Sigmoid();
+  //   auto Z3 = H2.forward(Z2);
 
-    auto loss = (S - training_lbls) * (S - training_lbls);
-    loss = loss.mean();
+  //   auto S = Z3.Sigmoid();
 
-    cout << "Loss: " << loss << "\n";
-    cout << "guesses: " << "\n"
-         << S << "\n";
-    cout << "should be: " << training_lbls << "\n";
+  //   auto loss = (S - training_lbls) * (S - training_lbls);
+  //   loss = loss.mean();
 
-    loss.backwards();
+  //   std::cout << "Loss: " << loss << "\n";
+  //   std::cout << "guesses: "
+  //             << "\n"
+  //             << S << "\n";
+  //   std::cout << "should be: " << training_lbls << "\n";
 
-    Input.step(LR);
-    H1.step(LR);
-    H2.step(LR);
-    Output.step(LR);
-    Usul::State::ComputeGraph.clear();
-  }
+  //   loss.backwards();
+
+  //   Input.step(LR);
+  //   H1.step(LR);
+  //   H2.step(LR);
+  //   Output.step(LR);
+  //   Usul::State::ComputeGraph.clear();
+  // }
 }

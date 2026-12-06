@@ -1,11 +1,13 @@
 {
     "name": "usul",
-    "version-string": "0.1.0",
+    "version-string": "1.5.0",
     "dependencies": [
         "xtensor",
         "xtensor-blas",
         "openblas",
         "lapack",
-        "dawn"
+        "cuda"
+ 
     ]
 }
+
